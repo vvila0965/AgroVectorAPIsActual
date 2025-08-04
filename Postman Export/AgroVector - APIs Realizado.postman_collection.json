@@ -1,0 +1,669 @@
+{
+	"info": {
+		"_postman_id": "a96f7f61-9cf6-4a6d-9209-126fb4fe2fa3",
+		"name": "AgroVector - APIs Realizado",
+		"description": "Integração do **AgroVector** para envio de dados do **realizado dos sistemas de teceiros** para um **modelo do realizado** do **AgroVector**.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "10093080",
+		"_collection_link": "https://red-shuttle-5099.postman.co/workspace/My-Workspace~5cd2c800-d98e-42eb-8173-e3e1560c8204/collection/10093080-a96f7f61-9cf6-4a6d-9209-126fb4fe2fa3?action=share&source=collection_link&creator=10093080"
+	},
+	"item": [
+		{
+			"name": "01 - Sequência de Corte",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Sequencia de Corte.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-harvest-calendar-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-harvest-calendar-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "02 - Execução de Atividades – OS’s Fechadas",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Execucao Atividades.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-activity-calendar-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-activity-calendar-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "03 - Uso de Equipamentos (Mecanizados)",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Equipamentos.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-equipment-class-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-equipment-class-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "04 - Uso de Equipamentos (Mecanizados) - Tempo de Parada",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Equipamentos - Tempo de Parada.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-equipment-class-stop-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-equipment-class-stop-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "05 - Consumo de Insumos",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Consumo Insumos.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-agricultural-input-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-agricultural-input-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "06 -Atividades Manuais - Apontamentos",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Atividades Manuais.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-manual-activity-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-manual-activity-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "07 - Atividades Manuais - Paradas",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Atividades Manuais - Tempo de Parada.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-manual-activity-stop-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-manual-activity-stop-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "08 - Abastecimento",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "planningModelCode",
+						"value": "{{planningModelCode}}",
+						"type": "text"
+					},
+					{
+						"key": "execute",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "wait",
+						"value": "false",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/G:/Meu Drive/Surface/Connware/projetos/VECTOR SOFTWARE/projeto USA/WebServicesDocs/Arquivos/Abastecimentos.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/actual-data/load-actual-fuel-supply-stop-csv",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"actual-data",
+						"load-actual-fuel-supply-stop-csv"
+					]
+				},
+				"description": "Upload dos dados realizados referentes a **execução da colheita** - **CSV**"
+			},
+			"response": []
+		},
+		{
+			"name": "Token",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "{{client_secret}}",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "{{client_id}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "grant_type",
+							"value": "client_credentials",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://{{host}}/api/oauth2/token",
+					"protocol": "https",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"oauth2",
+						"token"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "scope",
+				"value": "read.org",
+				"type": "string"
+			},
+			{
+				"key": "refreshRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenRequestParams",
+				"value": [
+					{
+						"key": "is_api_key",
+						"value": "true",
+						"enabled": false,
+						"send_as": "request_body"
+					}
+				],
+				"type": "any"
+			},
+			{
+				"key": "authRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenName",
+				"value": "meu_token",
+				"type": "string"
+			},
+			{
+				"key": "challengeAlgorithm",
+				"value": "S256",
+				"type": "string"
+			},
+			{
+				"key": "grant_type",
+				"value": "client_credentials",
+				"type": "string"
+			},
+			{
+				"key": "clientSecret",
+				"value": "{{client_secret}}",
+				"type": "string"
+			},
+			{
+				"key": "clientId",
+				"value": "{{client_id}}",
+				"type": "string"
+			},
+			{
+				"key": "addTokenTo",
+				"value": "header",
+				"type": "string"
+			},
+			{
+				"key": "client_authentication",
+				"value": "header",
+				"type": "string"
+			},
+			{
+				"key": "accessTokenUrl",
+				"value": "https://{{host}}/api/oauth2/token",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "host",
+			"value": "usa.agrovector.app/hml",
+			"type": "default"
+		},
+		{
+			"key": "client_id",
+			"value": "YURkSlZYQjViVWQyV1dkd09HMVVWbHA0TlRoUWJtRk9aVEJRVDNndlREUmtkbkZZY0d0bWVsazJObFF6UjJWWVNVWkVNWEF5VEM5a1ZuZE5NRTFwT1ZWbldUWnhSRWgyUWtkcFJHWllXRVJxU0d4MmRXRjBha295YXk5c1FrOW9VV0V4Y2xsR1QyTkNWVloyWmxCMmNEQjJTUzlaVEVObVIyOHhVelZPZUV3M1pUTkpRVWMyVVVKcGIzUkJMM1ppZVVKQ2MyRjNQVDA9",
+			"type": "default"
+		},
+		{
+			"key": "client_secret",
+			"value": "TDBKSFZtSkhiMkZJUkhNemRrZDBWMk5oWTJKU1NFYzFUV3RWTmtGcllXcHBMMDFwWm5OQ05rMUdkbkJ5V2s5b1IwNTRiMEY0Y25NM1ZVTnlLMUZ2VTNwWlMwVlFVQ3Q1Y2s5YVFuazBLME5MUVU5dGJubE9TbGhJYlV3NE4wZzNVMGxtZFdRMVJrUXpRalpZWjNwTVNHbzBiWEUyTUdKd2NtRkJUMnBFVW1WTFEwUXJUWE50VGtweU15dFpSbmhCUTFwTE5WUldXRXQ0ZVRWemJFMW1TbFZMTmtKRWJrWnNOVGRCUFE9PQ==",
+			"type": "default"
+		},
+		{
+			"key": "planningModelCode",
+			"value": "MODEL2425_1_REAL",
+			"type": "default"
+		}
+	]
+}

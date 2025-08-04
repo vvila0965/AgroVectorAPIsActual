@@ -1,0 +1,14 @@
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.GeneratedMSBuildEditorConfig.editorconfig
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.AssemblyInfoInputs.cache
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.AssemblyInfo.cs
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.csproj.CoreCompileInputs.cache
+F:\AgroVectorWS\AgroVectorAPIs\bin\Debug\net8.0\AgroVectorAPIs.exe
+F:\AgroVectorWS\AgroVectorAPIs\bin\Debug\net8.0\AgroVectorAPIs.deps.json
+F:\AgroVectorWS\AgroVectorAPIs\bin\Debug\net8.0\AgroVectorAPIs.runtimeconfig.json
+F:\AgroVectorWS\AgroVectorAPIs\bin\Debug\net8.0\AgroVectorAPIs.dll
+F:\AgroVectorWS\AgroVectorAPIs\bin\Debug\net8.0\AgroVectorAPIs.pdb
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.dll
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\refint\AgroVectorAPIs.dll
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.pdb
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\AgroVectorAPIs.genruntimeconfig.cache
+F:\AgroVectorWS\AgroVectorAPIs\obj\Debug\net8.0\ref\AgroVectorAPIs.dll
